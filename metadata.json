@@ -1,0 +1,6 @@
+{
+  "name": "Secure Notes Library",
+  "description": "Secure online PDF notes library with role-based admin management, screenshot protection, and watermarked in-app reading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
